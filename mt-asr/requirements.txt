@@ -1,0 +1,11 @@
+# Phiên bản đã kiểm tra ngày 29/11/2026 (bench/.venv, Python 3.12)
+mlx==0.32.4
+mlx-audio==0.6.3
+numpy==2.5.5
+fastapi==0.165.0
+starlette==1.10.0
+uvicorn==0.55.0
+python-multipart==0.0.34
+# Kiểm thử
+pytest==9.2.0
+httpx==0.29.0
