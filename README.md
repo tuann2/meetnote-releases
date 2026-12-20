@@ -27,11 +27,11 @@ Mọi thành phần chạy cục bộ ngay trong app:
 
 ## Bước 1: Cài app
 
-1. Vào trang [Releases](../../releases), tải `MeetNote_0.5.0_aarch64.dmg`.
+1. Vào trang [Releases](../../releases), tải `MeetNote_0.6.0_aarch64.dmg`.
 2. Kiểm tra mã băm (không bắt buộc nhưng nên làm):
 
    ```bash
-   shasum -a 256 ~/Downloads/MeetNote_0.5.0_aarch64.dmg
+   shasum -a 256 ~/Downloads/MeetNote_0.6.0_aarch64.dmg
    ```
 
    Kết quả phải khớp với dòng trong file `SHA256SUMS.txt` của bản release.
